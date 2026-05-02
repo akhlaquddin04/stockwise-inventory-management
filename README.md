@@ -66,7 +66,7 @@ inventory-management/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/inventory-management.git
+git clone https://github.com/USERNAME/inventory-management.git
 cd inventory-management
 ```
 
